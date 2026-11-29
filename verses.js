@@ -3,15 +3,17 @@
    31 DAYS
 ===================================================== */
 
+  //////////////////   NEED TO ADD THE VERSES FOR 29 TO 30 NOV    \\\\\\\\\\\\\\\
+
 const dailyVerses = {
 
     1: {
-        tamilReference: "எசாயா 41:10",
-        tamilVerse: "அஞ்சாதே, நான் உன்னுடன் இருக்கிறேன்;கலங்காதே, நான் உன் கடவுள்,நான் உனக்கு வலிமை அளிப்பேன்; உதவி செய்வேன்; என் நீதியின் வலக்கரத்தால் உன்னைத் தாங்குவேன்.",
-        englishReference: "Isaiah 41:10",
-        englishVerse: "Have no fear, for I am with you; do not be looking about in trouble, for I am your God; I will give you strength, yes, I will be your helper; yes, my true right hand will be your support.",
-        bibleImage: "https://i.pinimg.com/1200x/c7/f8/ee/c7f8eed27a372f52fdf90cd663ed4106.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/a5/23/14/a5231460dd3f1b627525a950aa878b8f.jpg",
+        tamilReference: "திருப்பாடல்கள் 27:14"   ,
+        tamilVerse: "நெஞ்சே! ஆண்டவருக்காகக் காத்திரு; மன உறுதிகொள்; உன் உள்ளம் வலிமை பெறட்டும்; ஆண்டவருக்காகக் காத்திரு.",
+        englishReference: "Let your hope be in the Lord: take heart and be strong; yes, let your hope be in the Lord.",
+        englishVerse: "Psalms 27:14",
+        bibleImage: "https://i.pinimg.com/1200x/7d/35/c8/7d35c8f2d324ace8b150f36be120ecfd.jpg",
+        backgroundImage: "https://i.pinimg.com/1200x/7d/35/c8/7d35c8f2d324ace8b150f36be120ecfd.jpg",
        bgm: "assests/audio/day1to7.mp3",
        
     },
@@ -19,12 +21,12 @@ const dailyVerses = {
         
 
     2: {
-        tamilReference: "எசாயா 40:11",
-        tamilVerse: "ஆயனைப்போல் தம் மந்தையை அவர் மேய்ப்பார்; ஆட்டுக்குட்டிகளைத் தம் கையால் ஒன்று சேர்ப்பார்; அவற்றைத் தம் தோளில் தூக்கிச் சுமப்பார்;",
-        englishReference: "Isaiah 40:11",
-        englishVerse: "He will give food to his flock like a keeper of sheep; with his arm he will get it together, and will take up the lambs on his breast, gently guiding those which are with young.",
-        bibleImage: "https://i.pinimg.com/736x/06/55/c5/0655c5d44280e7489d71a47fbc034d59.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/2f/e6/1e/2fe61e77725fba3c6e33326bd619e30e.jpg",
+        tamilReference: "எசாயா 40:31",
+        tamilVerse: "ஆண்டவர்மேல் நம்பிக்கை வைத்திருப்பவர்களோ புதிய ஆற்றல் பெறுவர். கழுகுகள்போல் இறக்கை விரித்து உயரே செல்வர்; அவர்கள் ஓடுவர்; களைப்படையார்; நடந்து செல்வர்; சோர்வடையார்.",
+        englishReference: "Isaiah 40:31",
+        englishVerse: "But those who are waiting for the Lord will have new strength; they will get wings like eagles: running, they will not be tired, and walking, they will have no weariness.",
+        bibleImage: "https://i.pinimg.com/736x/47/e9/5d/47e95d9d603db3066d6274732bd6ad4d.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/7a/d5/c9/7ad5c96bfb1afe25eb63da63ea469054.jpg",
         bgm: "assests/audio/day1to7.mp3",
 
         // prayer: {
@@ -38,12 +40,12 @@ const dailyVerses = {
 
 
     3: {
-        tamilReference: "திருப்பாடல்கள் 146:6",
-        tamilVerse: "அவரே விண்ணையும் மண்ணையும் கடலையும் அவற்றிலுள்ள யாவற்றையும் உருவாக்கியவர்; என்றென்றும் நம்பிக்கைக்கு உரியவராய் இருப்பவரும் அவரே!",
-        englishReference: "Psalms 146:6",
-        englishVerse: "Who made heaven and earth, the sea, and all things in them; who keeps faith for ever",
-        bibleImage: "https://i.pinimg.com/736x/b9/33/68/b933685e768a3fcd20fb06a7efa9b4a7.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/f3/29/a1/f329a112d12cc956235ed1f4d23d6b6f.jpg",
+        tamilReference: "புலம்பல் 3:22-23",
+        tamilVerse: "‘ஆண்டவரின் பேரன்பு முடிவுறவில்லை! அவரது இரக்கம் தீர்ந்துபோகவில்லை! காலைதோறும் அவை புதுப்பிக்கப்படுகின்றன! நீர் பெரிதும் நம்பிக்கைக்குரியவர்!’",
+        englishReference: "Lamentations 3:22-23",
+        englishVerse: "They are new every morning; great is your good faith. I said to myself, The Lord is my heritage; and because of this I will have hope in him.",
+        bibleImage: "https://i.pinimg.com/736x/c3/98/9b/c3989b5fbf1b38ce5e51f2bb67fc0f6d.jpg",
+        backgroundImage: "https://i.pinimg.com/1200x/93/65/f5/9365f5151d29c0ce60fced6bfea3e869.jpg",
        bgm: "assests/audio/day1to7.mp3",
 
        // prayer: {
@@ -57,12 +59,12 @@ const dailyVerses = {
 
 
     4: {
-        tamilReference: "யோவான் நற்செய்தி 15:16",
-        tamilVerse: "நீங்கள் என்னைத் தேர்ந்து கொள்ளவில்லை; நான்தான் உங்களைத் தேர்ந்து கொண்டேன். நீங்கள் கனி தரவும், நீங்கள் தரும் கனி நிலைத்திருக்கவும் உங்களை ஏற்படுத்தினேன். ஆகவே, நீங்கள் என் பெயரால் தந்தையிடம் கேட்பதையெல்லாம் அவர் உங்களுக்குக் கொடுப்பார்.",
-        englishReference: "John 32:7",
-        englishVerse: "You did not take me for yourselves, but I took you for myself; and I gave you the work of going about and producing fruit which will be for ever; so that whatever request you make to the Father in my name he may give it to you.",
-        bibleImage: "https://i.pinimg.com/736x/30/21/f8/3021f8b59aad552bcdbc747eee0081ee.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/0a/9c/21/0a9c21b33a48b333caa8e7a009df9bf0.jpg",
+        tamilReference: "உரோமையர் 15:13",
+        tamilVerse: "எதிர்நோக்கைத் தரும் கடவுள், நம்பிக்கையால் உண்டாகும் பெருமகிழ்ச்சியாலும், அமைதியாலும் உங்களை நிரப்புவாராக! அவ்வாறு தூய ஆவியின் வல்லமையால் நீங்கள் இன்னும் மிகுதியான எதிர்நோக்குடன் வாழ அருள்புரிவாராக.",
+        englishReference: "Romans 15:13",
+        englishVerse: "Now may the God of hope make you full of joy and peace through faith, so that all hope may be yours in the power of the Holy Spirit.",
+        bibleImage: "https://i.pinimg.com/1200x/78/df/99/78df9978b6f3d3c1f4037e359e956fe8.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/2c/90/de/2c90de9d28ac80a330d894cee97b1e92.jpg",
        bgm: "assests/audio/day1to7.mp3",
 
        
@@ -70,12 +72,12 @@ const dailyVerses = {
 
 
     5: {
-        tamilReference: "2 பேதுரு 1:5-7",
-        tamilVerse: "ஆகையால் நீங்கள் உங்கள் நம்பிக்கையோடு நற்பண்பும், நற்பண்போடு அறிவும், அறிவோடு தன்னடக்கமும், தன்னடக்கத்தோடு மன உறுதியும், மன உறுதியோடு இறைப்பற்றும், இறைப்பற்றோடு சகோதர நேயமும், சகோதர நேயத்தோடு அன்பும் கொண்டு விளங்குமாறு முழு ஆர்வத்தோடு முயற்சி செய்யுங்கள்.",
-        englishReference: "2 Peter 1:5-7",
-        englishVerse: "So,for this very cause, take every care; joining virtue to faith, and knowledge to virtue, And self-control to knowledge, and a quiet mind to self-control, and fear of God to a quiet mind, And love of the brothers to fear of God, and to love of the brothers, love itself.",
-        bibleImage: "https://i.pinimg.com/1200x/8f/c1/78/8fc17844ad4c037b6baddc097b3c7667.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/49/99/b2/4999b29e1a5ec9931679d15ddf1826fa.jpg",
+        tamilReference: "திருப்பாடல்கள் 34:17",
+        tamilVerse: "நீதிமான்கள் மன்றாடும்போது, ஆண்டவர் செவிசாய்க்கின்றார்; அவர்களை அனைத்து இடுக்கண்ணினின்றும் விடுவிக்கின்றார்.",
+        englishReference: "Psalms 34:17",
+        englishVerse: "The cry of the upright comes before the Lord, and he takes them out of all their troubles.",
+        bibleImage: "https://i.pinimg.com/1200x/35/0d/0a/350d0a5970e68da640c03cc5f1e106b5.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/ba/db/64/badb6442b7e799d6e434577a39b4c8c5.jpg",
        bgm: "assests/audio/day1to7.mp3",
 
       
@@ -94,7 +96,7 @@ const dailyVerses = {
     },
 
               ////////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
-   ////////////////////////////  NEED TO ADD THE VERSES FOR 7 TO  NOV 30 - PENDING \\\\\\\\\\\\\\
+   ////////////////////////////  NEED TO ADD THE VERSES FOR 7 TO  DEC 31 - PENDING \\\\\\\\\\\\\\
        ///////////////////////// \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\////////////////////
    
    7: {
@@ -388,8 +390,7 @@ const dailyVerses = {
       
     },
 
-      //////////////////   NEED TO ADD THE VERSES FOR 29 TO 30 NOV    \\\\\\\\\\\\\\\
-
+    
     29: {
         tamilReference: "திருப்பாடல் 103:5",
         tamilVerse: "அவர் உன் வாழ்நாளை நலன்களால் நிறைவுறச் செய்கின்றார்; உன் இளமை கழுகின் இளமையெனப் புதிதாய்ப் பொலிவுறும்.",
