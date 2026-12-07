@@ -118,12 +118,12 @@ const dailyVerses = {
     },
 
     8: {
-        tamilReference: "சபை உரையாளர் 3:11",
-        tamilVerse: "கடவுள் ஒவ்வொன்றையும் அதனதன் காலத்தில் செம்மையாகச் செய்கிறார்; காலத்தைப் பற்றிய உணர்வை மனிதருக்குத் தந்திருக்கிறார். ஆயினும், கடவுள் தொடக்க முதல் இறுதிவரை செய்துவருவதைக் கண்டறிய மனிதரால் இயலாது.",
-        englishReference: "Ecclesiastes 3:11",
-        englishVerse: " He has made everything right in its time; but he has made their hearts without knowledge, so that man is unable to see the works of God, from the first to the last.",
-        bibleImage: "https://i.pinimg.com/1200x/c3/be/ed/c3beed0f75be387b9e425c540a4d3e50.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/c3/be/ed/c3beed0f75be387b9e425c540a4d3e50.jpg",
+        tamilReference: "எசாயா 42:6",
+        tamilVerse: "ஆண்டவராகிய நான் நீதியை நிலைநாட்டுமாறு உம்மை அழைத்தேன்; உம் கையைப் பற்றிப்பிடித்து, உம்மைப் பாதுகாப்பேன்; மக்களுக்கு உடன்படிக்கையாகவும் பிற இனத்தாருக்கு ஒளியாகவும் நீர் இருக்குமாறு செய்வேன்.",
+        englishReference: "Isaiah 42:6",
+        englishVerse: "I the Lord have made you the vessel of my purpose, I have taken you by the hand, and kept you safe, and I have given you to be an agreement to the people, and a light to the nations.",
+        bibleImage: "https://i.pinimg.com/236x/5e/12/55/5e1255108d932d8920f422d70b658ef8.jpg",
+        backgroundImage: "https://i.pinimg.com/1200x/1e/b1/b4/1eb1b48931517c522b80c4d72d3240c5.jpg",
        bgm: "assests/audio/day8to14.mp3",
 
        // prayer: {
