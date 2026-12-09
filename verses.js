@@ -95,9 +95,6 @@ const dailyVerses = {
       
     },
 
-              ////////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
-   ////////////////////////////  NEED TO ADD THE VERSES FOR 7 TO  DEC 31 - PENDING \\\\\\\\\\\\\\
-       ///////////////////////// \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\////////////////////
    
    7: {
         tamilReference: "திருப்பாடல் 34:7",
@@ -149,26 +146,27 @@ const dailyVerses = {
       
     },
 
+   
 
     10: {
-        tamilReference: "திருப்பாடல் 68:19",
-        tamilVerse: "ஆண்டவர் போற்றி! போற்றி! நாளும் நம்மை அவர் தாங்கிக் கொள்கின்றார்; இறைவனே நம் மீட்பு.",
-        englishReference: "Psalms 68:19",
-        englishVerse: "Praise be to the Lord, who is our support day by day, even the God of our salvation.",
-        bibleImage: "https://i.pinimg.com/1200x/1a/85/af/1a85afd71f059404b0dce5cebd388c3d.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/92/6a/f8/926af8168f44fe754c68aee18ae1ca42.jpg",
+        tamilReference: "திருப்பாடல் 31:03",
+        tamilVerse: "என் கற்பாறையும் கோட்டையும் நீரே; உமது பெயரின் பொருட்டு எனக்கு வழிகாட்டி என்னை நடத்தியருளும்.",
+        englishReference: "Psalms 31:03",
+        englishVerse: "For you are my Rock and my strong tower; go in front of me and be my guide, because of your name.",
+        bibleImage: "https://i.pinimg.com/736x/bd/a1/6e/bda16eead602a26aeca98b1a2af8401d.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/bd/a1/6e/bda16eead602a26aeca98b1a2af8401d.jpg",
         bgm: "assests/audio/day8to14.mp3",      
     },
 
     
 
     11: {
-        tamilReference: "எசாயா 43:19",
-        tamilVerse: "இதோ புதுச்செயல் ஒன்றை நான் செய்கிறேன்; இப்பொழுதே அது தோன்றிவிட்டது; நீ அதைக் கூர்ந்து கவனிக்கவில்லையா? பாலைநிலத்தில் நான் பாதை ஒன்று அமைப்பேன்; பாழ்வெளியில் நீரோடைகளைத் தோன்றச் செய்வேன்.",
-        englishReference: "Isaiah 43:19",
-        englishVerse: "See, I am doing a new thing; now it is starting; will you not take note of it? I will even make a way in the waste land, and rivers in the dry country.",
-        bibleImage: "https://i.pinimg.com/736x/27/85/96/278596a7e6e7901af7097d38b2444f0a.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/1e/19/96/1e1996f58a760f62770bd1c96d803d17.jpg",
+        tamilReference: "நீதிமொழிகள் 16:7",
+        tamilVerse: "ஒருவருடைய செயல்கள் ஆண்டவருக்கு உகந்தவையாயிருக்குமானால், அவர் அவருடைய எதிரிகளையும் அவருக்கு நண்பராக்குவார்.",
+        englishReference: "Proverbs 16:7",
+        englishVerse: "When a man’s ways are pleasing to the Lord, he makes even his haters be at peace with him.",
+        bibleImage: "https://i.pinimg.com/236x/4d/da/8e/4dda8e2cfe12bbf794d8a77a5ae9aa1a.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/c8/09/c8/c809c89f9460427305eabe03977051f2.jpg",
         bgm: "assests/audio/day8to14.mp3",
 
        
@@ -176,17 +174,17 @@ const dailyVerses = {
 
 
     12: {
-        tamilReference: "திருப்பாடல் 34:7",
-        tamilVerse: "ஆண்டவருக்கு அஞ்சி வாழ்வோரை அவர்தம் தூதர் சூழ்ந்துநின்று காத்திடுவர்.",
-        englishReference: "Psalms 34:7",
-        englishVerse: "The angel of the Lord is ever watching over those who have fear of him, to keep them safe.",
-        bibleImage: "https://i.pinimg.com/736x/19/33/3a/19333ae0f49206c32df13b13ed8a5e89.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/81/fa/bc/81fabc038fecd9b67225287fb2f5d18c.jpg",
+        tamilReference: "எசாயா 58:11",
+        tamilVerse: "ஆண்டவர் தொடர்ந்து உன்னை வழிநடத்துவார்; வறண்ட சூழலில் உனக்கு நிறைவளிப்பார்; உன் எலும்புகளை வலிமையாக்குவார்; நீயும் நீர் பாய்ந்த தோட்டம்போலும், ஒருபோதும் வற்றாத நீரூற்றுபோலும் இருப்பாய்.",
+        englishReference: "Isaiah 58:11",
+        englishVerse: "And the Lord will be your guide at all times; in dry places he will give you water in full measure, and will make strong your bones; and you will be like a watered garden, and like an ever-flowing spring.",
+        bibleImage: "https://i.pinimg.com/236x/5e/12/55/5e1255108d932d8920f422d70b658ef8.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/c2/e7/95/c2e795342fbb9ce4a177cf085f66c6c2.jpg",
         bgm: "assests/audio/day8to14.mp3",
 
        
     },
-
+        
 
     13: {
        tamilReference: "உரோமையர் 15:5",
@@ -198,7 +196,10 @@ const dailyVerses = {
         bgm: "assests/audio/day8to14.mp3",
 
     },
-   
+
+           ////////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+    ////////////////////////////  NEED TO ADD THE VERSES FOR 14 TO  DEC 31 - PENDING \\\\\\\\\\\\\\
+         ///////////////////////// \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\////////////////////
 
     14: {
         tamilReference: "எசாயா 41:13",
