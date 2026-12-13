@@ -1501,3 +1501,116 @@ body {
     border-color: rgba(255, 255, 255, 0.5);
     box-shadow: none;
 }
+
+
+/* =========================================================
+   BRIGHT VERSE CARDS (TODAY'S VERSE SCREEN)
+========================================================= */
+
+.page-two .background-image::after {
+    background: linear-gradient(
+        to bottom,
+        rgba(35, 12, 60, 0.55) 0%,
+        rgba(20, 20, 50, 0.1) 45%,
+        rgba(5, 40, 50, 0.55) 100%
+    );
+}
+
+.page-two .verse-card {
+    border-width: 3px;
+    border-style: solid;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.page-two .tamil-card {
+    background: linear-gradient(135deg, rgba(255, 249, 210, 0.96), rgba(255, 211, 100, 0.95));
+    border-color: #ffb300;
+    color: #4a0d1f;
+}
+
+.page-two .english-card {
+    background: linear-gradient(135deg, rgba(232, 255, 251, 0.96), rgba(143, 232, 224, 0.95));
+    border-color: #00a99d;
+    color: #06244a;
+}
+
+.page-two .verse-reference,
+.page-two .verse-text {
+    text-shadow: none;
+}
+
+.page-two .verse-reference {
+    display: table;
+    margin: 0 auto 8px;
+    padding: 3px 16px;
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 800;
+}
+
+.page-two .tamil-card .verse-reference { background: #9d174d; }
+.page-two .english-card .verse-reference { background: #0f5e75; }
+
+.page-two .tamil-text { font-weight: 800; }
+.page-two .english-text { font-weight: 700; }
+
+.page-two #amenBtn {
+    background: linear-gradient(135deg, #7c2d92, #be185d);
+    color: #fff;
+}
+
+
+/* =========================================================
+   SEE-THROUGH CARDS + CLEAR BOLD TEXT
+========================================================= */
+
+/* background picture: only a very light shade */
+.page-two .background-image::after {
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.18) 0%,
+        rgba(0, 0, 0, 0) 45%,
+        rgba(0, 0, 0, 0.22) 100%
+    );
+}
+
+.page-two .verse-card {
+    border-width: 2px;
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+}
+
+/* change 0.62 : lower = more see-through, higher = more solid */
+.page-two .tamil-card {
+    background: linear-gradient(135deg, rgba(255, 249, 215, 0.55), rgba(255, 214, 110, 0.62));
+    color: #2b0010;
+}
+
+.page-two .english-card {
+    background: linear-gradient(135deg, rgba(232, 255, 251, 0.55), rgba(150, 232, 224, 0.62));
+    color: #001536;
+}
+
+/* white glow keeps dark letters clear over any picture */
+.page-two .verse-text {
+    text-shadow:
+        0 0 3px #fff,
+        0 0 6px #fff,
+        0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.page-two .tamil-text {
+    font-weight: 800;
+}
+
+.page-two .english-text {
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.page-two #amenCount {
+    margin: 0;
+}
