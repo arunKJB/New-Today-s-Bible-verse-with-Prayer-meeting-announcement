@@ -197,17 +197,14 @@ const dailyVerses = {
 
     },
 
-           ////////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
-    ////////////////////////////  NEED TO ADD THE VERSES FOR 14 TO  DEC 31 - PENDING \\\\\\\\\\\\\\
-         ///////////////////////// \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\////////////////////
-
+      
     14: {
-        tamilReference: "எசாயா 41:13",
-        tamilVerse: "ஏனெனில் நானே உன் கடவுளாகிய ஆண்டவர்; உன் வலக்கையைப் பற்றிப் பிடித்து, “அஞ்சாதே, உனக்குத் துணையாய் இருப்பேன்” என்று உன்னிடம் சொல்பவரும் நானே.",
-        englishReference: "Isaiah 41:13",
-        englishVerse: "For I, the Lord your God, have taken your right hand in mine, saying to you, Have no fear; I will be your helper.",
-        bibleImage: "https://i.pinimg.com/736x/4e/21/d7/4e21d76f4baf22b45061788856bbbf4c.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/7d/f9/24/7df924f0423d9c5a597c9d6661350e22.jpg",
+        tamilReference: "உரோமையர் 15:7",
+        tamilVerse: "கிறிஸ்து உங்களை ஏற்றுக் கொண்டது போல நீங்களும் ஒருவரை ஒருவர் ஏற்றுக்கொள்ளுங்கள். அப்போது கடவுளைப் பெருமைப்படுத்துவீர்கள்.",
+        englishReference: "Romans 15:7",
+        englishVerse: "So then, take one another to your hearts, as Christ took us, to the glory of God.",
+        bibleImage: "https://i.pinimg.com/736x/09/ad/61/09ad618167a3400957eb35862ffae487.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/43/8d/f4/438df483aa8dae4212d80088fa6e7d42.jpg",
         bgm: "assests/audio/day8to14.mp3",
 
        
@@ -215,12 +212,12 @@ const dailyVerses = {
 
 
     15: {
-        tamilReference: "எசாயா 41:10",
-        tamilVerse: "அஞ்சாதே, நான் உன்னுடன் இருக்கிறேன்;கலங்காதே, நான் உன் கடவுள்,நான் உனக்கு வலிமை அளிப்பேன்; உதவி செய்வேன்; என் நீதியின் வலக்கரத்தால் உன்னைத் தாங்குவேன்.",
-        englishReference: "Isaiah 41:10",
-        englishVerse: "Have no fear, for I am with you; do not be looking about in trouble, for I am your God; I will give you strength, yes, I will be your helper; yes, my true right hand will be your support.",
-        bibleImage: "https://i.pinimg.com/1200x/c7/f8/ee/c7f8eed27a372f52fdf90cd663ed4106.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/a5/23/14/a5231460dd3f1b627525a950aa878b8f.jpg",
+        tamilReference: "எசாயா 43:1",
+        tamilVerse: "யாக்கோபே, உன்னைப் படைத்தவரும் இஸ்ரயேலே, உன்னை உருவாக்கிய வருமான ஆண்டவர் இப்போது இவ்வாறு கூறுகிறார்: அஞ்சாதே, நான் உன்னை மீட்டுக் கொண்டேன்; உன் பெயரைச் சொல்லி உன்னை அழைத்தேன்; நீ எனக்கு உரியவன்.",
+        englishReference: "Isaiah 43:1",
+        englishVerse: "But now, says the Lord your Maker, O Jacob, and your life-giver, O Israel: have no fear, for I have taken up your cause; naming you by your name, I have made you mine.",
+        bibleImage: "https://i.pinimg.com/736x/e2/a7/84/e2a784322cb59676f9256572ff20b113.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/b7/fb/e1/b7fbe13b75597a93e5717f0d9bb27133.jpg",
         bgm: "assests/audio/day15to22.mp3",
 
        
@@ -228,25 +225,24 @@ const dailyVerses = {
 
 
     16: {
-        tamilReference: "திருப்பாடல் 85:12",
-        tamilVerse: "நல்லதையே ஆண்டவர் அருள்வார்; நல்விளைவை நம்நாடு நல்கும்.",
-        englishReference: "Psalms 85:12",
-        englishVerse: "The Lord will give what is good; and our land will give its increase.",
-        bibleImage: "https://i.pinimg.com/1200x/6b/96/25/6b96257619e83b32ba1adfb81a8fdd24.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/e9/48/f1/e948f156cb5f82fc3fa3052798e8ec3b.jpg",
+        tamilReference: "திருப்பாடல் 100:2",
+        tamilVerse: "ஆண்டவரை மகிழ்ச்சியுடன் வழிபடுங்கள்! மகிழ்ச்சிநிறை பாடலுடன் அவர் திருமுன் வாருங்கள்!",
+        englishReference: "Psalms 100:2",
+        englishVerse: "Give worship to the Lord with joy; come before him with a song.",
+        bibleImage: "https://i.pinimg.com/736x/ed/0d/7e/ed0d7ef11cb94aa003842826400225f7.jpg",
+        backgroundImage: "https://i.pinimg.com/1200x/ef/4b/e5/ef4be571a3024fb6bd447615fc0cafbb.jpg",
        bgm: "assests/audio/day15to22.mp3",
-
       
     },
 
 
     17: {
-        tamilReference: "திருப்பாடல் 138:7",
-        tamilVerse: "நான் துன்பத்தின் நடுவில் நடந்தாலும், என் உயிரைக் காக்கின்றீர்; என் எதிரிகளின் சினத்துக்கு எதிராக உமது கையை நீட்டுகின்றீர்; உமது வலக்கையால் என்னைக் காப்பாற்றுகின்றீர்.",
-        englishReference: "Psalms 138:7",
-        englishVerse: "Even when trouble is round me, you will give me life; your hand will be stretched out against the wrath of my haters, and your right hand will be my salvation.",
-        bibleImage: "https://i.pinimg.com/736x/38/a3/e0/38a3e027b2c3d3ee9ce10be844517d09.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/e8/7a/f1/e87af16e1b9107562debec09abb46f3b.jpg",
+        tamilReference: "திருப்பாடல் 4:8",
+        tamilVerse: "இனி, நான் மன அமைதியுடன் படுத்துறங்குவேன்; ஏனெனில், ஆண்டவரே, நான் தனிமையாயிருந்தாலும் நீரே என்னைப் பாதுகாப்புடன் வாழச் செய்கின்றீர்.",
+        englishReference: "Psalms 4:8",
+        englishVerse: "I will take my rest on my bed in peace, because you only, Lord, keep me safe.",
+        bibleImage: "https://i.pinimg.com/1200x/36/4f/a9/364fa9cd03be5f80d04ca55e9dcdb902.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/6c/19/e4/6c19e49ae06260a8fbe986030a6e9497.jpg",
        bgm: "assests/audio/day15to22.mp3",
 
        
@@ -254,12 +250,12 @@ const dailyVerses = {
 
 
     18: {
-        tamilReference: "1 கொரிந்தியர் 15:58",
-        tamilVerse: "என் அன்பார்ந்த சகோதர சகோதரிகளே, உறுதியோடு இருங்கள்; நிலையாய் நில்லுங்கள். ஆண்டவருக்காக நீங்கள் உழைப்பது வீண் போகாது என்பதை அறிந்து ஆண்டவரின் பணியை இன்னும் அதிகமாக எப்போதும் செய்யுங்கள்.",
-        englishReference: "1 Corinthians 15:58",
-        englishVerse: "My dear brothers, be strong in purpose and unmoved, ever giving yourselves to the work of the Lord, because you are certain that your work is not without effect in the Lord.",
-        bibleImage: "https://i.pinimg.com/1200x/cf/2d/5b/cf2d5bbdb76caedf26a279402cd4290a.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/14/53/43/145343485fa05a54a78c327b04fb0fcd.jpg",
+        tamilReference: "எபேசியர் 6:18",
+        tamilVerse: "எல்லா வேண்டல்களையும் மன்றாட்டுகளையும் இறைவனிடம் எழுப்புங்கள்; எப்போதும் தூய ஆவியின் துணை கொண்டு வேண்டுதல் செய்யுங்கள். இதில் உறுதியாய் நிலைத்திருந்து, விழிப்பாயிருங்கள்; இறைமக்கள் அனைவருக்காகவும் மன்றாடுங்கள்.",
+        englishReference: "Ephesians 6:18",
+        englishVerse: "With prayers and deep desires, making requests at all times in the Spirit, and keeping watch, with strong purpose, in prayer for all the saints,",
+        bibleImage: "https://i.pinimg.com/736x/2d/84/1b/2d841b986ef2e5db86a5208ef7d722e6.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/cf/2d/57/cf2d5789acf17b9ecbc43184890be281.jpg",
        bgm: "assests/audio/day15to22.mp3",
 
       
@@ -267,18 +263,16 @@ const dailyVerses = {
 
 
     19: {
-        tamilReference: "எபேசியர் 3:17",
-        tamilVerse: "நம்பிக்கையின் வழியாக, கிறிஸ்து உங்கள் உள்ளங்களில் குடிகொள்வாராக! அன்பே உங்கள் வாழ்வுக்கு ஆணிவேரும் அடித்தளமுமாய் அமைவதாக!",
-        englishReference: "Ephesians 3:17",
-        englishVerse: "So that Christ may have his place in your hearts through faith; and that you, being rooted and based in love,",
-        bibleImage: "https://i.pinimg.com/736x/ba/6b/6b/ba6b6b48be8989b46e644c47a2e2942a.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/0f/d0/d9/0fd0d9a80bbeeb2876fe186582f21e67.jpg",
+        tamilReference: "யோவான் நற்செய்தி 15:7",
+        tamilVerse: "நீங்கள் என்னுள்ளும் என் வார்த்தைகள் உங்களுள்ளும் நிலைத்திருந்தால் நீங்கள் விரும்பிக் கேட்பதெல்லாம் நடக்கும். ",
+        englishReference: "John 15:7",
+        englishVerse: "If you are in me at all times, and my words are in you, then anything for which you make a request will be done for you.",
+        bibleImage: "https://i.pinimg.com/736x/02/19/89/021989721a05576eccc9119af69565f1.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/b3/8b/bd/b38bbde746bb72762e9351d060460b81.jpg",
        bgm: "assests/audio/day15to22.mp3",
 
-       
-    },
-
-  
+         },
+      
 
     20: {
         tamilReference: "திருப்பாடல் 116:5",
@@ -291,8 +285,12 @@ const dailyVerses = {
 
        
     },
-
-
+               ////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+  ///////////////////////////////////////////   NEED TO ADD 21 TO 31 DEC //////////////////////////////////////////
+                ////////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+    //////////////////////////// NEED TO ADD THE VERSES FOR 21 TO 31 DEC - PENDING \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+            /////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\////////////////////
+   
     21: {
         tamilReference: "எசாயா 43:4",
         tamilVerse: "என் பார்வையில் நீ விலையேறப் பெற்றவன்; மதிப்புமிக்கவன்; நான் உன்மேல் அன்பு கூர்கிறேன்,",
