@@ -1,0 +1,129 @@
+/* ================= CHRISTMAS DECORATION (21-25 DEC ONLY) ================= */
+
+#xmasLayer {
+    position: fixed;
+    inset: 0;
+    z-index: 50;                /* above the pages (10), below glow (80), blessing bar (90) and logo (100) */
+    overflow: hidden;
+    pointer-events: none;       /* taps go through to your page */
+    border-radius: inherit;
+}
+
+/* ---------- string lights at the top ---------- */
+.xmas-lights {
+    position: absolute;
+    top: env(safe-area-inset-top, 0px);
+    left: 0;
+    right: 0;
+    height: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.xmas-lights::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #1f3d2b;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.xmas-bulb {
+    position: relative;
+    margin-top: 5px;
+    width: 10px;
+    height: 15px;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    background: currentColor;
+    box-shadow: 0 0 10px 3px currentColor;
+    animation: xmasTwinkle 1.6s ease-in-out infinite;
+}
+
+.xmas-bulb:nth-child(4n + 1) { color: #ff3b3b; animation-delay: 0s; }
+.xmas-bulb:nth-child(4n + 2) { color: #ffd23c; animation-delay: 0.4s; }
+.xmas-bulb:nth-child(4n + 3) { color: #3bff7a; animation-delay: 0.8s; }
+.xmas-bulb:nth-child(4n + 4) { color: #3bb8ff; animation-delay: 1.2s; }
+
+@keyframes xmasTwinkle {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%      { opacity: 0.35; transform: scale(0.85); }
+}
+
+/* ---------- falling snow ---------- */
+.xmas-flake {
+    position: absolute;
+    top: -8%;
+    left: var(--x);
+    font-size: var(--s);
+    color: #fff;
+    opacity: 0.9;
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.8);
+    animation: xmasFall var(--d) linear var(--delay) infinite;
+}
+
+@keyframes xmasFall {
+    0%   { top: -8%;  transform: translateX(0) rotate(0deg); }
+    50%  { transform: translateX(18px) rotate(180deg); }
+    100% { top: 108%; transform: translateX(-12px) rotate(360deg); }
+}
+
+/* ---------- corner decorations ---------- */
+.xmas-corner {
+    position: absolute;
+    bottom: 46px;
+    font-size: 40px;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.6));
+    animation: xmasSway 3s ease-in-out infinite;
+}
+
+.xmas-corner.left  { left: 6px;  transform-origin: bottom center; }
+.xmas-corner.right { right: 6px; transform-origin: bottom center; animation-delay: 1s; }
+
+@keyframes xmasSway {
+    0%, 100% { transform: rotate(-4deg); }
+    50%      { transform: rotate(4deg); }
+}
+
+/* ---------- greeting ---------- */
+.xmas-greeting {
+    position: absolute;
+    left: 50%;
+    bottom: 46px;
+    transform: translateX(-50%);
+    padding: 5px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(90deg, #b91c1c, #15803d);
+    border: 1px solid #ffd23c;
+    box-shadow: 0 0 14px rgba(255, 210, 60, 0.6);
+    animation: xmasGlow 2s ease-in-out infinite;
+}
+
+@keyframes xmasGlow {
+    0%, 100% { box-shadow: 0 0 8px rgba(255, 210, 60, 0.4); }
+    50%      { box-shadow: 0 0 18px rgba(255, 210, 60, 0.95); }
+}
+
+/* ---------- red & green glow around the screen ---------- */
+.xmas-frame-glow {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow:
+        inset 0 0 22px rgba(220, 38, 38, 0.45),
+        inset 0 0 50px rgba(22, 163, 74, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .xmas-flake,
+    .xmas-bulb,
+    .xmas-corner,
+    .xmas-greeting { animation: none; }
+}

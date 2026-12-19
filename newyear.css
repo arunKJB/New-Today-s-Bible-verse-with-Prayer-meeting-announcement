@@ -1,0 +1,148 @@
+/* ================= NEW YEAR DECORATION (31 DEC & 1 JAN ONLY) ================= */
+
+#nyLayer {
+    position: fixed;
+    inset: 0;
+    z-index: 50;                /* above the pages (10), below glow (80), blessing bar (90) and logo (100) */
+    overflow: hidden;
+    pointer-events: none;       /* taps go through to your page */
+    border-radius: inherit;
+}
+
+/* ---------- golden glow around the screen ---------- */
+.ny-frame-glow {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow:
+        inset 0 0 22px rgba(255, 210, 60, 0.5),
+        inset 0 0 55px rgba(168, 85, 247, 0.3);
+}
+
+/* ---------- party flags at the top ---------- */
+.ny-flags {
+    position: absolute;
+    top: env(safe-area-inset-top, 0px);
+    left: 0;
+    right: 0;
+    height: 34px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.ny-flags::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #ffd23c;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.ny-flag {
+    margin-top: 4px;
+    width: 0;
+    height: 0;
+    border-left: 9px solid transparent;
+    border-right: 9px solid transparent;
+    border-top: 22px solid currentColor;
+    transform-origin: top center;
+    animation: nySwing 2.4s ease-in-out infinite;
+}
+
+.ny-flag:nth-child(5n + 1) { color: #f43f5e; animation-delay: 0s; }
+.ny-flag:nth-child(5n + 2) { color: #ffd23c; animation-delay: 0.3s; }
+.ny-flag:nth-child(5n + 3) { color: #22d3ee; animation-delay: 0.6s; }
+.ny-flag:nth-child(5n + 4) { color: #a3e635; animation-delay: 0.9s; }
+.ny-flag:nth-child(5n + 5) { color: #c084fc; animation-delay: 1.2s; }
+
+@keyframes nySwing {
+    0%, 100% { transform: rotate(-7deg); }
+    50%      { transform: rotate(7deg); }
+}
+
+/* ---------- falling confetti ---------- */
+.ny-confetti {
+    position: absolute;
+    top: -6%;
+    left: var(--x);
+    width: var(--w);
+    height: calc(var(--w) * 1.6);
+    background: var(--c);
+    border-radius: 2px;
+    opacity: 0.95;
+    animation: nyConfetti var(--d) linear var(--delay) infinite;
+}
+
+@keyframes nyConfetti {
+    0%   { top: -6%;  transform: translateX(0) rotate(0deg); }
+    50%  { transform: translateX(20px) rotate(240deg); }
+    100% { top: 106%; transform: translateX(-14px) rotate(540deg); }
+}
+
+/* ---------- sparkling stars ---------- */
+.ny-star {
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    font-size: var(--s);
+    color: #ffe08a;
+    text-shadow: 0 0 8px #ffd23c;
+    animation: nyTwinkle 1.8s ease-in-out var(--delay) infinite;
+}
+
+@keyframes nyTwinkle {
+    0%, 100% { opacity: 0.15; transform: scale(0.6); }
+    50%      { opacity: 1;    transform: scale(1.15); }
+}
+
+/* ---------- corner decorations ---------- */
+.ny-corner {
+    position: absolute;
+    bottom: 46px;
+    font-size: 40px;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.6));
+    animation: nyBounce 2.2s ease-in-out infinite;
+}
+
+.ny-corner.left  { left: 6px; }
+.ny-corner.right { right: 6px; animation-delay: 0.7s; }
+
+@keyframes nyBounce {
+    0%, 100% { transform: translateY(0) rotate(-5deg); }
+    50%      { transform: translateY(-8px) rotate(5deg); }
+}
+
+/* ---------- greeting ---------- */
+.ny-greeting {
+    position: absolute;
+    left: 50%;
+    bottom: 46px;
+    transform: translateX(-50%);
+    padding: 5px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(90deg, #7e22ce, #db2777);
+    border: 1px solid #ffd23c;
+    box-shadow: 0 0 14px rgba(255, 210, 60, 0.6);
+    animation: nyGlow 2s ease-in-out infinite;
+}
+
+@keyframes nyGlow {
+    0%, 100% { box-shadow: 0 0 8px rgba(255, 210, 60, 0.4); }
+    50%      { box-shadow: 0 0 18px rgba(255, 210, 60, 0.95); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ny-flag,
+    .ny-confetti,
+    .ny-star,
+    .ny-corner,
+    .ny-greeting { animation: none; }
+}
