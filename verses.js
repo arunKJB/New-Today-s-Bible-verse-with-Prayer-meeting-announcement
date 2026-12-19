@@ -292,12 +292,12 @@ const dailyVerses = {
             /////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\////////////////////
    
     21: {
-        tamilReference: "எசாயா 43:4",
-        tamilVerse: "என் பார்வையில் நீ விலையேறப் பெற்றவன்; மதிப்புமிக்கவன்; நான் உன்மேல் அன்பு கூர்கிறேன்,",
-        englishReference: "Isaiah 43:4",
-        englishVerse: "Because of your value in my eyes, you have been honoured, and loved by me",
-        bibleImage: "https://i.pinimg.com/1200x/64/51/bd/6451bdf7ca0de047757ce6f8852d6973.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/b9/19/20/b91920dbfc93fdeb04045598d08c227c.jpg",
+        tamilReference: "உரோமையர் 15:13",
+        tamilVerse: "எதிர்நோக்கைத் தரும் கடவுள், நம்பிக்கையால் உண்டாகும் பெருமகிழ்ச்சியாலும், அமைதியாலும் உங்களை நிரப்புவாராக! அவ்வாறு தூய ஆவியின் வல்லமையால் நீங்கள் இன்னும் மிகுதியான எதிர்நோக்குடன் வாழ அருள்புரிவாராக.",
+        englishReference: "Romans 15:13",
+        englishVerse: "Now may the God of hope make you full of joy and peace through faith, so that all hope may be yours in the power of the Holy Spirit.",
+        bibleImage: "https://i.pinimg.com/1200x/12/7e/90/127e90dd707afbb801652cddbe3c3383.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/b2/38/50/b238502b0ab3f814b642935757e2b99c.jpg",
        bgm: "assests/audio/day15to22.mp3",
 
       
@@ -305,24 +305,24 @@ const dailyVerses = {
 
               
     22: {
-        tamilReference: "திருப்பாடல்கள் 118:24",
-        tamilVerse: "ஆண்டவர் தோற்றுவித்த வெற்றியின் நாள் இதுவே; இன்று அக்களிப்போம்; அகமகிழ்வோம்.",
-        englishReference: "Psalms 118:24",
-        englishVerse: "This is the day which the Lord has made; we will be full of joy and delight in it.",
-        bibleImage: "https://i.pinimg.com/736x/ab/28/ff/ab28ff2aeaa097e964478081324d8c7c.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/60/90/16/609016ed5bd84cc02d26e3c99ebb4a81.jpg",
+        tamilReference: "திருப்பாடல்கள் 130:5",
+        tamilVerse: "ஆண்டவருக்காக ஆவலுடன் நான் காத்திருக்கின்றேன்; என் நெஞ்சம் காத்திருக்கின்றது; அவரது சொற்களுக்காக ஆவலுடன் காத்திருக்கின்றேன்.",
+        englishReference: "Psalms 130:5",
+        englishVerse: "I am waiting for the Lord, my soul is waiting for him, and my hope is in his word.",
+        bibleImage: "https://i.pinimg.com/736x/18/80/cf/1880cf3ee5dcd26a3fb0ef4df3f21403.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/af/3f/64/af3f644a21b4a69d9ba72029ae6d426e.jpg",
        bgm: "assests/audio/day15to22.mp3",
        
     },
 
 
     23: {
-        tamilReference: "நீதிமொழிகள் 3:5",
-        tamilVerse: "முழு மனத்தோடு ஆண்டவரை நம்பு; உன் சொந்த அறிவாற்றலைச் சார்ந்து நில்லாதே.",
-        englishReference: "Proverbs 3:5",
-        englishVerse: "Put all your hope in God, not looking to your reason for support.",
-        bibleImage: "https://i.pinimg.com/1200x/a2/6f/c5/a26fc5a013aeadda34159e40837ba9fa.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/3c/ae/1b/3cae1b81b8dd1cd4e712fd97e1a38713.jpg",
+        tamilReference: "எசாயா 60:1",
+        tamilVerse: "எழு! ஒளிவீசு! உன் ஒளி தோன்றியுள்ளது. ஆண்டவரின் மாட்சி உன்மேல் உதித்துள்ளது!",
+        englishReference: "Isaiah 3:5",
+        englishVerse: "Up! let your face be bright, for your light has come, and the glory of the Lord is shining on you.",
+        bibleImage: "https://i.pinimg.com/1200x/42/9e/28/429e28a00f4b0e309fdf6e6c9b3dc3d1.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/c0/00/eb/c000eb2fc2f5ca43fcc0a0f1208dc4db.jpg",
        bgm: "assests/audio/day23to31.mp3",
 
        
@@ -330,36 +330,35 @@ const dailyVerses = {
 
 
     24: {
-        tamilReference: "திருப்பாடல் 118:14",
-        tamilVerse: "ஆண்டவரே என் ஆற்றல்; என் பாடல்; என் மீட்பும் அவரே.",
-        englishReference: "Psalms 118:14",
-        englishVerse: "The Lord is my strength and my song; he has become my salvation.",
-        bibleImage: "https://i.pinimg.com/236x/97/a6/82/97a682550d624856e0f95304cb427029.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/19/83/5b/19835be5637269c196a3599855564997.jpg",
+        tamilReference: "லூக்கா 1:78-79",
+        tamilVerse: "இருளிலும் இறப்பின் பிடியிலும் இருப்போர்க்கு ஒளிதரவும், நம்முடைய கால்களை அமைதி வழியில் நடக்கச் செய்யவும் நம் கடவுளின் பரிவுள்ளத்தாலும் இரக்கத்தாலும் விண்ணிலிருந்து விடியல் நம்மைத் தேடிவருகிறது",
+        englishReference: "Luke 1:78-79",
+        englishVerse: "Because of the loving mercies of our God, by which the dawn from heaven has come to us, To give light to those in dark places, and in the shade of death, so that our feet may be guided into the way of peace.",
+        bibleImage: "https://i.pinimg.com/736x/8d/21/bc/8d21bc9af84cbed75637ba43b3fd5c28.jpg",
+        backgroundImage: "https://i.pinimg.com/1200x/23/37/8e/23378e469198cda9de9dce04f9ebaea4.jpg",
        bgm: "assests/audio/day23to31.mp3",
 
-      
-    },
+          },
 
 
     25: {
-        tamilReference: "உரோமையர் 12:9",
-        tamilVerse: "இயேசு, “மனிதரால் இயலாதவற்றைக் கடவுளால் செய்ய இயலும்” என்றார்.",
-        englishReference: "Romans 12:9",
-        englishVerse: "But He said, Things which are not possible with man are possible with God.",
-        bibleImage: "https://i.pinimg.com/736x/c2/22/b9/c222b957cf9de02c7dd8be141a4648fb.jpg",
-        backgroundImage: "https://i.pinimg.com/236x/86/44/b5/8644b53ed25599dba075377c82326955.jpg", 
+        tamilReference: "லூக்கா 2:11",
+        tamilVerse: "இன்று ஆண்டவராகிய மெசியா என்னும் மீட்பர் உங்களுக்காகத் தாவீதின் ஊரில் பிறந்திருக்கிறார்.",
+        englishReference: "Luke 2:11",
+        englishVerse: "For on this day, in the town of David, a Saviour has come to birth, who is Christ the Lord.",
+        bibleImage: "https://i.pinimg.com/736x/c9/46/ce/c946ce51483031f112a33efc58b8cfe3.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/51/1e/17/511e178b70db7b551fd7f424ba41a9ab.jpg", 
        bgm: "assests/audio/day23to31.mp3",
     },
 
 
     26: {
-        tamilReference: "திருப்பாடல் 5:11",
-        tamilVerse: "ஆனால், உம்மிடம் அடைக்கலம் புகுவோர் அனைவரும் மகிழ்வர்; அவர்கள் எந்நாளும் களித்து ஆர்ப்பரிப்பர்; நீர் அவர்களைப் பாதுகாப்பீர்; உமது பெயரில் பற்றுடையோர் உம்மில் அக்களிப்பர்.",
-        englishReference: "Psalms 5:11",
-        englishVerse: "But let all those who put their faith in you be glad with cries of joy at all times, and let all the lovers of your name be glad in you.",
-        bibleImage: "https://i.pinimg.com/1200x/32/c2/a4/32c2a4bcecd66c64314befdeb3985c35.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/cb/70/cf/cb70cf0f9e9c6c09a88bd8e1965a0e71.jpg",
+        tamilReference: "திருப்பாடல் 126:5",
+        tamilVerse: "ஆண்டவர் நமக்கு மாபெரும் செயல் புரிந்துள்ளார்; அதனால் நாம் பெருமகிழ்ச்சியுறுகின்றோம்.",
+        englishReference: "Psalms 126:5",
+        englishVerse: "The Lord has done great things for us; because of which we are glad.",
+        bibleImage: "https://i.pinimg.com/1200x/26/2f/41/262f41ac226a0e7dd91a69aa3c2642b7.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/36/18/06/36180610929f41d414d0db31028be7a9.jpg",
        bgm: "assests/audio/day23to31.mp3",
     },
    
@@ -376,6 +375,11 @@ const dailyVerses = {
      
     },
 
+   ////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+  ///////////////////////////////////////////   NEED TO ADD 28 TO 31 DEC //////////////////////////////////////////
+                ////////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+    //////////////////////////// NEED TO ADD THE VERSES FOR 28 TO 31 DEC - PENDING \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+            /////////////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\////////////////////
 
     28: {
         tamilReference: "நீதிமொழிகள் 2:7",
@@ -411,20 +415,19 @@ const dailyVerses = {
         bibleImage: "https://i.pinimg.com/736x/59/6a/30/596a30edf9edd729c639ec31f83d6ea5.jpg",
         backgroundImage: "https://i.pinimg.com/736x/2b/cf/99/2bcf990450ba12a474523e3c0904ea06.jpg",
        bgm: "assests/audio/day23to31.mp3",
+       
+    },
 
        
+    31: {
+        tamilReference: "2 சாமுவேல் 22:33",
+        tamilVerse: "இறைவன் எனக்கு வலிமைமிகு கோட்டையாய் உள்ளார்; என் வழியை பாதுகாப்பானதாய்ச் செய்தவரும் அவரே.",
+        englishReference: "2 Samuel 22:33",
+        englishVerse: "God puts a strong band about me, guiding me in a straight way.",
+        bibleImage: "https://i.pinimg.com/1200x/d8/2f/9e/d82f9eed2359f81f8b90124ba5584067.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/85/7e/67/857e678c11ce48dcdad9da568624cfa9.jpg",
+       bgm: "assests/audio/day23to31.mp3",
+   
     }
-
-
-    // 31: {
-    //     tamilReference: "2 சாமுவேல் 22:33",
-    //     tamilVerse: "இறைவன் எனக்கு வலிமைமிகு கோட்டையாய் உள்ளார்; என் வழியை பாதுகாப்பானதாய்ச் செய்தவரும் அவரே.",
-    //     englishReference: "2 Samuel 22:33",
-    //     englishVerse: "God puts a strong band about me, guiding me in a straight way.",
-    //     bibleImage: "https://i.pinimg.com/1200x/d8/2f/9e/d82f9eed2359f81f8b90124ba5584067.jpg",
-    //     backgroundImage: "https://i.pinimg.com/736x/85/7e/67/857e678c11ce48dcdad9da568624cfa9.jpg",
-    //    bgm: "assests/audio/day23to31.mp3",
-
-    // }
 
 };
