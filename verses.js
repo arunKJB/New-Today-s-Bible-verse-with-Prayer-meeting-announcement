@@ -14,7 +14,7 @@ const dailyVerses = {
         englishVerse: "Psalms 27:14",
         bibleImage: "https://i.pinimg.com/1200x/7d/35/c8/7d35c8f2d324ace8b150f36be120ecfd.jpg",
         backgroundImage: "https://i.pinimg.com/1200x/7d/35/c8/7d35c8f2d324ace8b150f36be120ecfd.jpg",
-       bgm: "assests/audio/day1to7.mp3",
+       bgm: "assests/audio/1newyear.mp3",
        
     },
 
@@ -348,7 +348,7 @@ const dailyVerses = {
         englishVerse: "For on this day, in the town of David, a Saviour has come to birth, who is Christ the Lord.",
         bibleImage: "https://i.pinimg.com/736x/c9/46/ce/c946ce51483031f112a33efc58b8cfe3.jpg",
         backgroundImage: "https://i.pinimg.com/736x/51/1e/17/511e178b70db7b551fd7f424ba41a9ab.jpg", 
-       bgm: "assests/audio/day23to31.mp3",
+       bgm: "assests/audio/25thChritstmas.mp3",
     },
 
 
