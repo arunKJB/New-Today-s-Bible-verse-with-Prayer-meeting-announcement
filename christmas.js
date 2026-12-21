@@ -1,5 +1,6 @@
 /* =====================================================
-   CHRISTMAS DECORATION - ONLY 21 TO 25 DECEMBER
+   CHRISTMAS DECORATION - 21 TO 25 DECEMBER
+   Bottom greeting: ONLY on 25 December.
    Works only in December of CHRISTMAS_YEAR.
    After 25 Dec (and in January) nothing is added.
 ===================================================== */
@@ -18,6 +19,11 @@
         const dayOk = now.getDate() >= START_DAY && now.getDate() <= END_DAY;
 
         return yearOk && monthOk && dayOk;
+    }
+
+    /* bottom greeting only on the 25th */
+    function isChristmasDay() {
+        return isChristmasTime() && new Date().getDate() === 25;
     }
 
     /* For testing only: open the page with  ?xmas=1  to preview on any day */
@@ -69,12 +75,16 @@
         right.className = "xmas-corner right";
         right.textContent = "🎅";
 
-        /* greeting */
-        const greeting = document.createElement("div");
-        greeting.className = "xmas-greeting";
-        greeting.textContent = "🎄 இனிய கிறிஸ்துமஸ் நல்வாழ்த்துக்கள் 🎄";
+        layer.append(left, right);
 
-        layer.append(left, right, greeting);
+        /* greeting - 25 December only (also shown with ?xmas=1) */
+        if (isChristmasDay() || forced) {
+            const greeting = document.createElement("div");
+            greeting.className = "xmas-greeting";
+            greeting.textContent = "🎄 இனிய கிறிஸ்துமஸ் நல்வாழ்த்துக்கள் 🎄";
+            layer.appendChild(greeting);
+        }
+
         document.body.appendChild(layer);
     });
 
