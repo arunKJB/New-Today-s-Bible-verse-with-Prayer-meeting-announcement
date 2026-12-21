@@ -20,6 +20,13 @@
     <link rel="stylesheet" href="history.css">
     <link rel="stylesheet" href="christmas.css">
     <link rel="stylesheet" href="newyear.css">
+    <link rel="stylesheet" href="share.css">
+    <link rel="stylesheet" href="prayer.css">
+    <link rel="manifest" href="manifest.json">
+    <meta property="og:title" content="✝️ இன்றைய நம்பிக்கை தரும் நல்வாக்கு">
+    <meta property="og:description" content="உங்களுக்கான இன்றைய இறைவார்த்தை. தொட்டுப் பாருங்கள்.">
+    <meta property="og:url" content="https://todaysbibleversekoinoniakg.vercel.app/">
+    <meta property="og:image" content="https://todaysbibleversekoinoniakg.vercel.app/icon-512.png">
 </head>
 
 <body>
@@ -57,7 +64,7 @@
         <div class="background-image image-one" id="firstBackground"></div>
 
         <div class="page-content first-screen-content" id="firstScreenContent">
-            <img id="bibleImage" src="" alt="Holy Bible" class="bible-image">
+            <!-- <img id="bibleImage" src="" alt="Holy Bible" class="bible-image"> -->
 
             <h1 class="main-title">📖 இன்றைய நம்பிக்கை தரும் நல்வாக்கு 📖</h1>
 
@@ -89,9 +96,13 @@
                     <p id="amenCount"></p>
                 </section>
 
-                <br>
-                <br>
-
+                <div class="share-bar">
+                    <button id="waBtn" type="button">📤 WhatsApp-ல் பகிருங்கள்</button>
+                    <button id="imageBtn" type="button">🖼️ Status</button>
+                    <button id="listenBtn" type="button">🔈 கேளுங்கள் / Listen</button>
+                    <button id="installBtn" type="button" hidden>📲 Install App</button>
+                </div>
+                                
                 <!-- PRAYER CARD -->
                 <!-- <section class="prayer-card">
                     <h2 id="prayerTitle"></h2>
@@ -122,9 +133,12 @@
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="verses.js"></script>
     <script src="script.js"></script>
+    <script src="share.js"></script>
+    <script src="prayer.js"></script>
     <script src="history.js"></script>
     <script src="christmas.js"></script>
     <script src="newyear.js"></script>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
