@@ -1,12 +1,13 @@
 /* =====================================================
-   NEW YEAR DECORATION - ONLY 31 DEC AND 1 JAN
-   Works only on 31 Dec 2026 and 1 Jan 2027.
+   NEW YEAR DECORATION - 30 DEC TO 1 JAN
+   Decorations: 30 Dec 2026, 31 Dec 2026 and 1 Jan 2027.
+   Bottom greeting: ONLY on 1 Jan 2027.
    From 2 Jan onwards nothing is added.
 ===================================================== */
 
 (function () {
 
-    const NEWYEAR_EVE_YEAR = 2026;   // year in which 31 Dec falls
+    const NEWYEAR_EVE_YEAR = 2026;   // year in which 30 and 31 Dec fall
                                      // set to null to repeat every year
 
     function isNewYearTime() {
@@ -16,7 +17,7 @@
         const day = now.getDate();
 
         const eveOk =
-            month === 11 && day === 31 &&
+            month === 11 && (day === 30 || day === 31) &&
             (NEWYEAR_EVE_YEAR === null || year === NEWYEAR_EVE_YEAR);
 
         const newYearDayOk =
@@ -26,12 +27,17 @@
         return eveOk || newYearDayOk;
     }
 
+    /* bottom greeting only on 1 January */
+    function isNewYearDay() {
+        return isNewYearTime() && new Date().getMonth() === 0;
+    }
+
     /* For testing only: open the page with  ?newyear=1  to preview on any day */
     const forced = new URLSearchParams(location.search).get("newyear") === "1";
 
     if (!isNewYearTime() && !forced) return;
 
-    /* Dec 31 shows the coming year, Jan 1 shows the current year */
+    /* Dec (preview) shows the coming year, Jan 1 shows the current year */
     const now = new Date();
     const newYear = now.getMonth() === 11 ? now.getFullYear() + 1 : now.getFullYear();
 
@@ -91,12 +97,16 @@
         right.className = "ny-corner right";
         right.textContent = "🥳";
 
-        /* greeting */
-        const greeting = document.createElement("div");
-        greeting.className = "ny-greeting";
-        greeting.textContent = `🎊 இனிய ${newYear} புத்தாண்டு நல்வாழ்த்துக்கள் 🎊`;
+        layer.append(left, right);
 
-        layer.append(left, right, greeting);
+        /* greeting - 1 January only (also shown with ?newyear=1) */
+        if (isNewYearDay() || forced) {
+            const greeting = document.createElement("div");
+            greeting.className = "ny-greeting";
+            greeting.textContent = `🎊 இனிய ${newYear} புத்தாண்டு நல்வாழ்த்துக்கள் 🎊`;
+            layer.appendChild(greeting);
+        }
+
         document.body.appendChild(layer);
     });
 
