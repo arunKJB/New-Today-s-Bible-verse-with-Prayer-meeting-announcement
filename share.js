@@ -94,7 +94,10 @@ document.addEventListener("DOMContentLoaded", () => {
         ctx.textBaseline = "top";
 
         /* today's picture, filling the whole image */
-        const picture = await loadImage(todayPictureUrl());
+        const pictureUrl = todayPictureUrl();
+        const picture =
+            (pictureUrl && await loadImage("/api/img?u=" + encodeURIComponent(pictureUrl))) ||
+            await loadImage(pictureUrl);
         if (picture) {
             const k = Math.max(W / picture.width, H / picture.height);
             const w = picture.width * k, h = picture.height * k;
