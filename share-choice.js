@@ -74,7 +74,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 console.warn("Image could not be loaded:", src);
                 resolve(null);
             };
-            img.src = src;
+            // Pinterest images are loaded through our own site (api/image.js)
+            img.src = src.startsWith("https://i.pinimg.com/")
+                ? `/api/image?url=${encodeURIComponent(src)}`
+                : src;
         });
     }
 
