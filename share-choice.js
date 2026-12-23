@@ -62,15 +62,22 @@ document.addEventListener("DOMContentLoaded", () => {
         return lines;
     }
 
+    const SITE_URL = "https://todaysbibleversekoinoniakg.vercel.app/";
+    const copyLink = () => navigator.clipboard?.writeText(SITE_URL).catch(() => {});
+
     const LOGO = "assests/koinoniaKGlogo.jpg";
 
+    const pictures = new Map();
+
     function loadImage(src) {
-        return new Promise((resolve) => {
+        if (pictures.has(src)) return pictures.get(src);
+        const promise = new Promise((resolve) => {
             if (!src) return resolve(null);
             const img = new Image();
             img.crossOrigin = "anonymous";
             img.onload = () => resolve(img);
             img.onerror = () => {
+                pictures.delete(src); // try again next time
                 console.warn("Image could not be loaded:", src);
                 resolve(null);
             };
@@ -79,6 +86,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 ? `/api/image?url=${encodeURIComponent(src)}`
                 : src;
         });
+        pictures.set(src, promise);
+        return promise;
     }
 
     // Reads whichever picture is showing behind today's verse
@@ -131,6 +140,7 @@ document.addEventListener("DOMContentLoaded", () => {
             ctx.fillStyle = "#10213f";
             ctx.fillRect(0, 0, W, H);
         }
+        if (!background) readyKey = ""; // rebuild on the next tap
         byId("choiceNote").textContent =
             background ? "" : "பின்னணிப் படம் கிடைக்கவில்லை (background not loaded)";
 
@@ -219,12 +229,45 @@ document.addEventListener("DOMContentLoaded", () => {
         ctx.fillStyle = "#ffffff";
         ctx.fillText(site, 540, 1817);
 
-        const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
+        const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.9));
         if (!blob) throw new Error("Image could not be created");
 
         const today = new Date().toLocaleDateString("en-CA");
-        return new File([blob], `nalvaakku-${today}.png`, { type: "image/png" });
+        return new File([blob], `nalvaakku-${today}.jpg`, { type: "image/jpeg" });
     }
+
+    /* ---------- Prepare the image before it is asked for ---------- */
+
+    let readyKey = "";
+    let ready = null;
+    let timer = null;
+
+    function prepare() {
+        const key = [text("tamilVerse"), text("englishVerse"), dailyBackgroundURL()].join("|");
+        if (key !== readyKey) {
+            readyKey = key;
+            ready = makeImage().catch((error) => {
+                readyKey = "";
+                throw error;
+            });
+        }
+        return ready;
+    }
+
+    function prepareSoon() {
+        if (timer) return;
+        timer = setTimeout(() => {
+            timer = null;
+            if (text("tamilVerse")) prepare().catch(console.error);
+        }, 200);
+    }
+
+    const verseScreen = byId("verse-screen");
+    if (verseScreen) {
+        new MutationObserver(prepareSoon).observe(verseScreen,
+            { subtree: true, childList: true, characterData: true, attributes: true });
+    }
+    prepareSoon();
 
     /* ---------- Open the chooser instead of the old action ---------- */
 
@@ -242,7 +285,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Prepare the image now, so Share opens instantly on tap
         try {
-            file = await makeImage();
+            file = await prepare();
             byId("choiceDownload").disabled = false;
             byId("choiceShare").disabled = false;
         } catch (error) {
@@ -266,12 +309,14 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     byId("choiceDownload").addEventListener("click", () => {
+        copyLink(); // ready to paste as the caption
         download();
         box.close();
     });
 
     byId("choiceShare").addEventListener("click", async () => {
         box.close();
+        copyLink(); // backup in case the app drops the caption
 
         if (!navigator.canShare?.({ files: [file] })) {
             alert("இந்த browser-ல் Share வசதி இல்லை. படம் Download செய்யப்படும்.");
@@ -280,7 +325,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         try {
-            await navigator.share({ files: [file] });
+            await navigator.share({ files: [file], text: SITE_URL });
         } catch (error) {
             if (error.name !== "AbortError") console.error(error);
         }
