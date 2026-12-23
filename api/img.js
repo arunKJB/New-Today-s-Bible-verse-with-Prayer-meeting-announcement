@@ -1,29 +1,21 @@
-/* Fetches a Pinterest picture so the status image can use it.
-   Only i.pinimg.com is allowed. */
+// Fetches a Pinterest image and serves it from your own site
 module.exports = async (req, res) => {
     try {
-        const target = new URL(String(req.query.u || ""));
-        if (target.protocol !== "https:" || target.hostname !== "i.pinimg.com") {
-            res.status(400).send("Not allowed");
-            return;
+        const url = new URL(req.query.url);
+        if (url.protocol !== "https:" || url.hostname !== "i.pinimg.com") {
+            return res.status(400).send("Only i.pinimg.com images are allowed");
         }
-        const upstream = await fetch(target.href, {
-            headers: { "User-Agent": "Mozilla/5.0", "Referer": "https://www.pinterest.com/" }
-        });
-        if (!upstream.ok) {
-            res.status(502).send("Picture not found");
-            return;
+
+        const response = await fetch(url);
+        const type = response.headers.get("content-type") || "";
+        if (!response.ok || !type.startsWith("image/")) {
+            return res.status(502).send("Image not available");
         }
-        const type = upstream.headers.get("content-type") || "image/jpeg";
-        if (!type.startsWith("image/")) {
-            res.status(400).send("Not a picture");
-            return;
-        }
+
         res.setHeader("Content-Type", type);
-        res.setHeader("Cache-Control", "public, s-maxage=2592000, max-age=86400");
-        res.setHeader("Access-Control-Allow-Origin", "*");
-        res.status(200).send(Buffer.from(await upstream.arrayBuffer()));
+        res.setHeader("Cache-Control", "public, max-age=86400, s-maxage=86400");
+        res.send(Buffer.from(await response.arrayBuffer()));
     } catch (error) {
-        res.status(400).send("Bad request");
+        res.status(400).send("Invalid image address");
     }
 };
