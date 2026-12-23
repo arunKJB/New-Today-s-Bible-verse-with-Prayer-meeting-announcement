@@ -5,6 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const style = document.createElement("style");
     style.textContent = `
         #choiceBox {
+            position: fixed; inset: 0; margin: auto !important; height: fit-content;
             width: min(90vw, 340px); border: 1px solid #d4af37; border-radius: 16px;
             padding: 20px; background: #10213f; color: #fff; text-align: center;
             font-family: "Noto Sans Tamil", sans-serif;
