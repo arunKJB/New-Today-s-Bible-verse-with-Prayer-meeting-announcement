@@ -319,7 +319,7 @@ const dailyVerses = {
     23: {
         tamilReference: "எசாயா 60:1",
         tamilVerse: "எழு! ஒளிவீசு! உன் ஒளி தோன்றியுள்ளது. ஆண்டவரின் மாட்சி உன்மேல் உதித்துள்ளது!",
-        englishReference: "Isaiah 3:5",
+        englishReference: "Isaiah 60:1",
         englishVerse: "Up! let your face be bright, for your light has come, and the glory of the Lord is shining on you.",
         bibleImage: "https://i.pinimg.com/1200x/42/9e/28/429e28a00f4b0e309fdf6e6c9b3dc3d1.jpg",
         backgroundImage: "https://i.pinimg.com/736x/c0/00/eb/c000eb2fc2f5ca43fcc0a0f1208dc4db.jpg",
