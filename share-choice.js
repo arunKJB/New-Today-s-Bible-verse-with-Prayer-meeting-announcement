@@ -29,6 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
     box.setAttribute("aria-labelledby", "choiceHeading");
     box.innerHTML = `
         <h2 id="choiceHeading">என்ன செய்ய வேண்டும்?</h2>
+        <p id="choiceNote"></p>
         <div class="row-btns">
             <button type="button" id="choiceDownload">⬇️ Download</button>
             <button type="button" id="choiceShare">📤 Share</button>
@@ -61,6 +62,42 @@ document.addEventListener("DOMContentLoaded", () => {
         return lines;
     }
 
+    const LOGO = "assests/koinoniaKGlogo.jpg";
+
+    function loadImage(src) {
+        return new Promise((resolve) => {
+            if (!src) return resolve(null);
+            const img = new Image();
+            img.crossOrigin = "anonymous";
+            img.onload = () => resolve(img);
+            img.onerror = () => {
+                console.warn("Image could not be loaded:", src);
+                resolve(null);
+            };
+            img.src = src;
+        });
+    }
+
+    // Reads whichever picture is showing behind today's verse
+    function dailyBackgroundURL() {
+        const holder = byId("dailyBackground");
+        const places = [
+            [holder], [holder, "::before"], [holder, "::after"],
+            [byId("verse-screen")], [byId("background")], [document.body]
+        ];
+        for (const [el, pseudo] of places) {
+            if (!el) continue;
+            if (el === holder && !pseudo) {
+                const child = holder.querySelector("img");
+                if (child) return child.currentSrc || child.src;
+            }
+            const match = getComputedStyle(el, pseudo || null)
+                .backgroundImage.match(/url\(["']?(.*?)["']?\)/);
+            if (match) return match[1];
+        }
+        return "";
+    }
+
     async function makeImage() {
         const blocks = [
             ["✝️ இன்றைய நம்பிக்கை தரும் நல்வாக்கு ✝️", 700, 44, "#f4d675", 40],
@@ -74,6 +111,10 @@ document.addEventListener("DOMContentLoaded", () => {
         await Promise.all(blocks.map(([str, weight, size]) =>
             document.fonts.load(font(weight, size), str || "அ")));
 
+        const [background, logo] = await Promise.all(
+            [loadImage(dailyBackgroundURL()), loadImage(LOGO)]);
+        const logoSpace = logo ? 210 : 0;
+
         const canvas = document.createElement("canvas");
         const ctx = canvas.getContext("2d");
         const width = 1080;
@@ -83,16 +124,24 @@ document.addEventListener("DOMContentLoaded", () => {
             return { lines: wrap(ctx, str, 920), weight, size, color, gap };
         });
         const contentHeight = laid.reduce(
-            (sum, b) => sum + b.lines.length * b.size * 1.6 + b.gap, 0);
+            (sum, b) => sum + b.lines.length * b.size * 1.6 + b.gap, logoSpace);
 
         canvas.width = width;
         canvas.height = Math.max(1080, Math.ceil(contentHeight + 160));
 
-        const bg = ctx.createLinearGradient(0, 0, 0, canvas.height);
-        bg.addColorStop(0, "#10213f");
-        bg.addColorStop(1, "#050b18");
-        ctx.fillStyle = bg;
+        if (background) {
+            // Fill the whole image without stretching the picture
+            const scale = Math.max(width / background.width, canvas.height / background.height);
+            const w = background.width * scale;
+            const h = background.height * scale;
+            ctx.drawImage(background, (width - w) / 2, (canvas.height - h) / 2, w, h);
+            ctx.fillStyle = "rgba(0, 0, 0, .45)"; // keeps the verse readable
+        } else {
+            ctx.fillStyle = "#10213f";
+        }
         ctx.fillRect(0, 0, width, canvas.height);
+        byId("choiceNote").textContent =
+            background ? "" : "பின்னணிப் படம் கிடைக்கவில்லை (background not loaded)";
 
         ctx.strokeStyle = "#d4af37";
         ctx.lineWidth = 4;
@@ -101,6 +150,16 @@ document.addEventListener("DOMContentLoaded", () => {
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
         let y = (canvas.height - contentHeight) / 2;
+
+        if (logo) {
+            ctx.save();
+            ctx.beginPath();
+            ctx.arc(width / 2, y + 85, 85, 0, Math.PI * 2);
+            ctx.clip();
+            ctx.drawImage(logo, width / 2 - 85, y, 170, 170);
+            ctx.restore();
+            y += logoSpace;
+        }
 
         laid.forEach((b) => {
             ctx.font = font(b.weight, b.size);
