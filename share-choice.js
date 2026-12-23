@@ -102,77 +102,122 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     async function makeImage() {
-        const blocks = [
-            ["✝️ இன்றைய நம்பிக்கை தரும் நல்வாக்கு ✝️", 700, 44, "#f4d675", 40],
-            [text("tamilVerse"), 600, 46, "#ffffff", 16],
-            [text("tamilReference"), 700, 36, "#f4d675", 60],
-            [text("englishVerse"), 500, 38, "#ffffff", 16],
-            [text("englishReference"), 700, 32, "#f4d675", 0]
-        ];
+        const W = 1080, H = 1920;
         const font = (weight, size) => `${weight} ${size}px "Noto Sans Tamil", sans-serif`;
+        const tamil = text("tamilVerse"), english = text("englishVerse");
+        const tamilRef = text("tamilReference"), englishRef = text("englishReference");
+        const site = "✝️ todaysbibleversekoinoniakg.vercel.app ✝️";
 
-        await Promise.all(blocks.map(([str, weight, size]) =>
-            document.fonts.load(font(weight, size), str || "அ")));
-
+        await Promise.all([
+            document.fonts.load(font(700, 58), tamil + tamilRef || "அ"),
+            document.fonts.load(font(700, 48), english + englishRef || "A")
+        ]);
         const [background, logo] = await Promise.all(
             [loadImage(dailyBackgroundURL()), loadImage(LOGO)]);
-        const logoSpace = logo ? 210 : 0;
 
         const canvas = document.createElement("canvas");
+        canvas.width = W;
+        canvas.height = H;
         const ctx = canvas.getContext("2d");
-        const width = 1080;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
 
-        const laid = blocks.map(([str, weight, size, color, gap]) => {
-            ctx.font = font(weight, size);
-            return { lines: wrap(ctx, str, 920), weight, size, color, gap };
-        });
-        const contentHeight = laid.reduce(
-            (sum, b) => sum + b.lines.length * b.size * 1.6 + b.gap, logoSpace);
-
-        canvas.width = width;
-        canvas.height = Math.max(1080, Math.ceil(contentHeight + 160));
-
+        /* Background */
         if (background) {
-            // Fill the whole image without stretching the picture
-            const scale = Math.max(width / background.width, canvas.height / background.height);
-            const w = background.width * scale;
-            const h = background.height * scale;
-            ctx.drawImage(background, (width - w) / 2, (canvas.height - h) / 2, w, h);
-            ctx.fillStyle = "rgba(0, 0, 0, .45)"; // keeps the verse readable
+            const s = Math.max(W / background.width, H / background.height);
+            const w = background.width * s, h = background.height * s;
+            ctx.drawImage(background, (W - w) / 2, (H - h) / 2, w, h);
         } else {
             ctx.fillStyle = "#10213f";
+            ctx.fillRect(0, 0, W, H);
         }
-        ctx.fillRect(0, 0, width, canvas.height);
         byId("choiceNote").textContent =
             background ? "" : "பின்னணிப் படம் கிடைக்கவில்லை (background not loaded)";
 
-        ctx.strokeStyle = "#d4af37";
-        ctx.lineWidth = 4;
-        ctx.strokeRect(30, 30, width - 60, canvas.height - 60);
-
-        ctx.textAlign = "center";
-        ctx.textBaseline = "middle";
-        let y = (canvas.height - contentHeight) / 2;
-
+        /* Logo with gold ring */
         if (logo) {
             ctx.save();
             ctx.beginPath();
-            ctx.arc(width / 2, y + 85, 85, 0, Math.PI * 2);
+            ctx.arc(540, 145, 84, 0, Math.PI * 2);
             ctx.clip();
-            ctx.drawImage(logo, width / 2 - 85, y, 170, 170);
+            ctx.drawImage(logo, 456, 61, 168, 168);
             ctx.restore();
-            y += logoSpace;
+            ctx.beginPath();
+            ctx.arc(540, 145, 84, 0, Math.PI * 2);
+            ctx.strokeStyle = "#f2c94c";
+            ctx.lineWidth = 6;
+            ctx.stroke();
         }
 
-        laid.forEach((b) => {
-            ctx.font = font(b.weight, b.size);
-            ctx.fillStyle = b.color;
-            b.lines.forEach((line) => {
-                ctx.fillText(line, width / 2, y + b.size * 0.8);
-                y += b.size * 1.6;
+        function rounded(x, y, w, h, r) {
+            ctx.beginPath();
+            ctx.moveTo(x + r, y);
+            ctx.arcTo(x + w, y, x + w, y + h, r);
+            ctx.arcTo(x + w, y + h, x, y + h, r);
+            ctx.arcTo(x, y + h, x, y, r);
+            ctx.arcTo(x, y, x + w, y, r);
+            ctx.closePath();
+        }
+
+        /* Measure both cards; shrink the text if a verse is very long */
+        const cards = [
+            { verse: tamil, ref: tamilRef, size: 58, gap: 91, pill: 63, first: 141, end: 124,
+              from: "#fbf0c4", to: "#f3c95f", border: "#f5b51b", badge: "#9c174d", ink: "#4a0d22" },
+            { verse: english, ref: englishRef, size: 48, gap: 72, pill: 61, first: 135, end: 111,
+              from: "#e0f7f3", to: "#8bddd5", border: "#14a89d", badge: "#115e74", ink: "#0b2447" }
+        ];
+        let scale = 1.02, total;
+        do {
+            scale -= 0.02;
+            cards.forEach((c) => {
+                ctx.font = font(700, c.size * scale);
+                c.lines = wrap(ctx, c.verse, 880);
+                c.height = c.first + (c.lines.length - 1) * c.gap * scale + c.end;
             });
-            y += b.gap;
+            total = cards[0].height + 43 + cards[1].height;
+        } while (total > 1440 && scale > 0.4);
+
+        /* Draw the cards */
+        let y = Math.min(515, 1740 - total);
+        cards.forEach((c) => {
+            const fill = ctx.createLinearGradient(60, y, 1020, y + c.height);
+            fill.addColorStop(0, c.from);
+            fill.addColorStop(1, c.to);
+            ctx.save();
+            ctx.shadowColor = "rgba(0, 0, 0, .45)";
+            ctx.shadowBlur = 24;
+            ctx.shadowOffsetY = 10;
+            rounded(60, y, 960, c.height, 44);
+            ctx.fillStyle = fill;
+            ctx.fill();
+            ctx.restore();
+            ctx.strokeStyle = c.border;
+            ctx.lineWidth = 6;
+            ctx.stroke();
+
+            ctx.font = font(700, 38);
+            const pillWidth = ctx.measureText(c.ref).width + 70;
+            rounded(540 - pillWidth / 2, y + c.pill - 32, pillWidth, 64, 32);
+            ctx.fillStyle = c.badge;
+            ctx.fill();
+            ctx.fillStyle = "#ffffff";
+            ctx.fillText(c.ref, 540, y + c.pill);
+
+            ctx.font = font(700, c.size * scale);
+            ctx.fillStyle = c.ink;
+            c.lines.forEach((line, i) =>
+                ctx.fillText(line, 540, y + c.first + i * c.gap * scale));
+            y += c.height + 43;
         });
+
+        /* Website address */
+        ctx.font = font(700, 32);
+        const siteWidth = ctx.measureText(site).width + 50;
+        rounded(540 - siteWidth / 2, 1785, siteWidth, 64, 32);
+        ctx.fillStyle = "rgba(0, 0, 0, .65)";
+        ctx.fill();
+        ctx.fillStyle = "#ffffff";
+        ctx.fillText(site, 540, 1817);
 
         const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
         if (!blob) throw new Error("Image could not be created");
