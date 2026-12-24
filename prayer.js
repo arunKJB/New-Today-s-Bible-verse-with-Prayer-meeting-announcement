@@ -116,3 +116,43 @@ document.addEventListener("DOMContentLoaded", () => {
         box.close();
     });
 });
+
+                        // Prayer ANNOUNCEMENTS \\
+
+/* Shows the next upcoming programme found in verses.js */
+(function () {
+    function showPrayerCard() {
+        const card = document.querySelector(".prayer-card");
+        if (!card) return;
+
+        const now = new Date();
+
+        // Look through all days, so the card can show before the event date
+        const event = Object.values(dailyVerses)
+            .map((day) => day.prayerData)
+            .find((data) => data && now >= new Date(data.startsAt) && now <= new Date(data.endsAt));
+
+        if (!event) {
+            card.style.display = "none";
+            return;
+        }
+
+        Object.entries(event).forEach(([id, text]) => {
+            const element = document.getElementById(id);
+            if (element) element.textContent = text;
+        });
+
+        // Change the date wording on the 25th and 26th (India time)
+        const today = now.toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
+        const label = { "2026-12-25": "நாளை", "2026-12-26": "இன்று" }[today];
+        if (label) {
+            document.getElementById("prayerDate").textContent = `📅 ${label} (26-12-2026)`;
+        }
+
+        card.style.display = "block";
+        card.style.visibility = "visible";
+        card.style.opacity = "1";
+    }
+
+    showPrayerCard();
+})();
