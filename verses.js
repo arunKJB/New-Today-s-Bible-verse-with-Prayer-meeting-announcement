@@ -338,6 +338,16 @@ const dailyVerses = {
         backgroundImage: "https://i.pinimg.com/1200x/23/37/8e/23378e469198cda9de9dce04f9ebaea4.jpg",
        bgm: "assests/audio/day23to31.mp3",
 
+        prayerData: {
+           prayerTitle: "கிறிஸ்துமஸ் நற்செய்தி கொண்டாட்டம்",  
+           prayerDescription: "🎶இறைப்புகழ்ச்சி|📖இறைசெய்தி|🎭கலை நிகழ்ச்சிகள்|✝️குணமளிக்கும் தெய்வீகத் திருப்பலி",
+           prayerDate: "📅 வரும் சனிக்கிழமை (26-12-2026)",
+           prayerTime: "⏰ காலை 9 மணி முதல் மதியம் 1 மணி வரை",
+           prayerPlace: "📍 புனித திருமுழுக்கு யோவான் சிற்றாலயம், கொய்னோனியா இல்லம், புஷ்பகிரி.",
+           startsAt: "2026-12-24T00:00:00+05:30",
+            endsAt: "2026-12-26T23:59:59+05:30"
+        }
+
           },
 
 
