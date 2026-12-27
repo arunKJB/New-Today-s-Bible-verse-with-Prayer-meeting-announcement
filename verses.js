@@ -397,7 +397,7 @@ const dailyVerses = {
         englishReference: "1 Corinthians 13:7",
         englishVerse: "Love has the power of undergoing all things, having faith in all things, hoping all things.",
         //bibleImage: "https://i.pinimg.com/736x/9f/98/a0/9f98a0bd07d905deb22f18aaa90ddefc.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/9f/98/a0/9f98a0bd07d905deb22f18aaa90ddefc.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/99/41/49/9941496b2b21a3e156800b7cc38e7c2e.jpg",
        bgm: "assests/audio/day23to31.mp3",
 
       
