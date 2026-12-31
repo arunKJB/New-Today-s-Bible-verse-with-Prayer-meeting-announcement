@@ -10,7 +10,7 @@ const dailyVerses = {
     1: {
         tamilReference: "எசாயா 30:23"   ,
         tamilVerse: "நீங்கள் நிலத்தில் விதைத்துள்ள விதைமீது ஆண்டவர் மழை பொழிவார்; நிலத்தின் விளைவான உணவு செழுமையாகவும் மிகுதியாகவும் இருக்கும்; அந்நாளில் உன் மந்தை பரந்த மேய்ச்சல் வெளியில் மேயும்.",
-        englishReference: "Psalms 30:23",
+        englishReference: "Isaiah 30:23",
         englishVerse: " And he will give rain for your seed, so that you may put it in the earth; and you will have bread from the produce of the earth, good and more than enough for your needs: in that day the cattle will get their food in wide grass-lands.",
 //        bibleImage: "https://i.pinimg.com/1200x/7d/35/c8/7d35c8f2d324ace8b150f36be120ecfd.jpg",
         backgroundImage: "https://i.pinimg.com/1200x/aa/57/d1/aa57d10183a288fa04c622014450d2c9.jpg",
