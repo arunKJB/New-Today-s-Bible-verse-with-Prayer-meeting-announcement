@@ -8,12 +8,12 @@
 const dailyVerses = {
 
     1: {
-        tamilReference: "திருப்பாடல்கள் 27:14"   ,
-        tamilVerse: "நெஞ்சே! ஆண்டவருக்காகக் காத்திரு; மன உறுதிகொள்; உன் உள்ளம் வலிமை பெறட்டும்; ஆண்டவருக்காகக் காத்திரு.",
-        englishReference: "Let your hope be in the Lord: take heart and be strong; yes, let your hope be in the Lord.",
-        englishVerse: "Psalms 27:14",
+        tamilReference: "எசாயா 30:23"   ,
+        tamilVerse: "நீங்கள் நிலத்தில் விதைத்துள்ள விதைமீது ஆண்டவர் மழை பொழிவார்; நிலத்தின் விளைவான உணவு செழுமையாகவும் மிகுதியாகவும் இருக்கும்; அந்நாளில் உன் மந்தை பரந்த மேய்ச்சல் வெளியில் மேயும்.",
+        englishReference: "Psalms 30:23",
+        englishVerse: " And he will give rain for your seed, so that you may put it in the earth; and you will have bread from the produce of the earth, good and more than enough for your needs: in that day the cattle will get their food in wide grass-lands.",
 //        bibleImage: "https://i.pinimg.com/1200x/7d/35/c8/7d35c8f2d324ace8b150f36be120ecfd.jpg",
-        backgroundImage: "https://i.pinimg.com/1200x/7d/35/c8/7d35c8f2d324ace8b150f36be120ecfd.jpg",
+        backgroundImage: "https://i.pinimg.com/1200x/aa/57/d1/aa57d10183a288fa04c622014450d2c9.jpg",
        bgm: "assests/audio/1newyear.mp3",
        
     },
