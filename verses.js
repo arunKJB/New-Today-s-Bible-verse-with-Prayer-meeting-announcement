@@ -14,7 +14,7 @@ const dailyVerses = {
         englishVerse: " And he will give rain for your seed, so that you may put it in the earth; and you will have bread from the produce of the earth, good and more than enough for your needs: in that day the cattle will get their food in wide grass-lands.",
 //        bibleImage: "https://i.pinimg.com/1200x/7d/35/c8/7d35c8f2d324ace8b150f36be120ecfd.jpg",
         backgroundImage: "https://i.pinimg.com/1200x/aa/57/d1/aa57d10183a288fa04c622014450d2c9.jpg",
-       bgm: "assests/audio/1newyear.mp3",
+       bgm: "assests/audio/day1to7.mp3",
        
     },
 
