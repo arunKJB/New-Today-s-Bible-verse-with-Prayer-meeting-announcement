@@ -21,12 +21,12 @@ const dailyVerses = {
         
 
     2: {
-        tamilReference: "எசாயா 40:31",
-        tamilVerse: "ஆண்டவர்மேல் நம்பிக்கை வைத்திருப்பவர்களோ புதிய ஆற்றல் பெறுவர். கழுகுகள்போல் இறக்கை விரித்து உயரே செல்வர்; அவர்கள் ஓடுவர்; களைப்படையார்; நடந்து செல்வர்; சோர்வடையார்.",
-        englishReference: "Isaiah 40:31",
-        englishVerse: "But those who are waiting for the Lord will have new strength; they will get wings like eagles: running, they will not be tired, and walking, they will have no weariness.",
+        tamilReference: "எரேமியா 29:11",
+        tamilVerse: "உங்களுக்காக நான் வகுத்திருக்கும் திட்டங்கள் எனக்குத் தெரியும் அன்றோ! அவை வளமான எதிர்காலத்தையும் நம்பிக்கையும் உங்களுக்கு அளிப்பதற்கான நல்வாழ்வின் திட்டங்களே அன்றி, கேடு விளைவிப்பதற்கான திட்டங்கள் அல்ல, என்கிறார் ஆண்டவர்.",
+        englishReference: "Jeremiah 29:11",
+        englishVerse: "For I am conscious of my thoughts about you, says the Lord, thoughts of peace and not of evil, to give you hope at the end.",
  //       bibleImage: "https://i.pinimg.com/736x/47/e9/5d/47e95d9d603db3066d6274732bd6ad4d.jpg",
-        backgroundImage: "https://i.pinimg.com/736x/7a/d5/c9/7ad5c96bfb1afe25eb63da63ea469054.jpg",
+        backgroundImage: "https://i.pinimg.com/736x/a0/fc/a0/a0fca0120071fdd63c219d3bf1e71fcd.jpg",
         bgm: "assests/audio/day1to7.mp3",
 
         // prayer: {
